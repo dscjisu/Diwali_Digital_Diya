@@ -1,5 +1,6 @@
-<!-- BANNER IMAGE: Paste your event banner URL or relative path below -->
-![Diwali Digital Diya Banner](PASTE_BANNER_IMAGE_HERE)
+
+<img width="2560" height="640" alt="image" src="https://github.com/user-attachments/assets/cbad191d-e328-41ea-9548-6a5ad283b77f" />
+
 
 ---
 
@@ -63,7 +64,7 @@ Build a functional and publicly accessible **Diwali Greeting Website** featuring
 - Both a **publicly accessible live website** and a **public GitHub repository** are mandatory.
 
 ### Submission Requirements
-Submit your entry through the **[Official Google Form](PASTE_GOOGLE_FORM_LINK_HERE)** with:
+Submit your entry through the **[Official Google Form](https://forms.gle/xPYZRGtqbmza6QJf6)** with:
 1. **Live Website URL**
 2. **Public GitHub Repository URL**
 3. **Team Name and Participant Details**
