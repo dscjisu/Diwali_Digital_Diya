@@ -1,5 +1,6 @@
 # 🏆 Diwali Digital Diya — Winner Announcement! 🪔✨
 
+
 A huge congratulations to **Team Yariti** for winning **🥇 1st Place** at **Diwali Digital Diya**! 🎉
 
 Representing **Narula Institute of Technology (NiT)**, the team comprising **Arya Bhagat** and **Nivriti Pandey** impressed us with their creativity and efforts in bringing the spirit of Diwali to the digital world.
@@ -30,4 +31,4 @@ Congratulations once again, **Yariti**! Keep building, keep creating, and keep s
 
 ---
 
-*Organised by **GDG on Campus JIS University** & **AWS Student Builder Group at JIS University** • Co-partnered by **Elixpo***
+<sub><i>Organised by <b>GDG on Campus JIS University</b> & <b>AWS Student Builder Group at JIS University</b> • Co-partnered by <b>Elixpo</b></i></sub>
