@@ -1,5 +1,7 @@
 # 🏆 Diwali Digital Diya — Winner Announcement! 🪔✨
 
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/bf6d1889-3799-442f-ab2e-9349f957a83f" />
+
 
 A huge congratulations to **Team Yariti** for winning **🥇 1st Place** at **Diwali Digital Diya**! 🎉
 
